@@ -45,3 +45,4 @@ EOF
 # --- Arithmetic and Subshell ---
 ((count++))
 echo "Factorial of $count: $(factorial $count)"
+
